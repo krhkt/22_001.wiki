@@ -1,0 +1,30 @@
+* This is a AsciiDoc
+
+((*Bold*)) thing 
+
+[.line-through]#line-through not support by role#
+
+e^ix^ = cos x + i sin x
+
+CURVED QUOTES
+
+"`double curved quotes`"
+
+'`single curved quotes`'
+
+A ``std::vector```'s size is the number of items it contains.
+
+LINKS
+
+https://asciidoctor.org - automatic!
+
+https://asciidoctor.org[Asciidoctor]
+
+
+FOOTNOTES
+
+A statement.footnote:[Clarification about this statement.]
+
+A bold statement!footnote:disclaimer[Opinions are my own.]
+
+Another bold statement.footnote:disclaimer[]
