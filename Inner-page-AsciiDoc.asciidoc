@@ -6,7 +6,7 @@
 
 e^ix^ = cos x + i sin x
 
-CURVED QUOTES
+=== Curved quotes
 
 "`double curved quotes`"
 
@@ -14,14 +14,17 @@ CURVED QUOTES
 
 A ``std::vector```'s size is the number of items it contains.
 
-LINKS
+=== Links
 
 https://asciidoctor.org - automatic!
 
 https://asciidoctor.org[Asciidoctor]
 
+https://github.com/krhkt/22_001/issues/12
 
-FOOTNOTES
+
+
+=== Footnotes
 
 A statement.footnote:[Clarification about this statement.]
 
