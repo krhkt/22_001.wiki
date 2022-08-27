@@ -1,1 +1,20 @@
-this is a simple text
+=== Text ===
+
+this is ''italic'', this is '''bold''', and this is '''''both'''''.
+
+-> 4 apostrophes make a quoted bold text ''''simple text''''.
+
+two lines to create a paragraph, but single
+line breaks doesn't have influence on the rendered output.
+
+However, line breaks are support<br/>
+by using the html tag.
+
+Are signatures supported?<br/>
+Attempt to sign: ~~~
+
+Attempt to add date/time: ~~~~~
+
+his is how to monospace a text: <kbd>typewriter</kbd> ''(doesn't work)''<br/>
+and this is how to display as code: <code>var x = 10;</code>
+
