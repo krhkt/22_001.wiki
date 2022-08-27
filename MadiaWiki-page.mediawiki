@@ -16,5 +16,44 @@ Attempt to sign: ~~~
 Attempt to add date/time: ~~~~~
 
 his is how to monospace a text: <kbd>typewriter</kbd> ''(doesn't work)''<br/>
+
 and this is how to display as code: <code>var x = 10;</code>
 
+<mark>highlighted text</mark> also doesn't work.
+
+<blockquote>
+blockquote requires html tags
+</blockquote>
+
+<!-- this a comment -->
+----
+=== Lists ===
+* item a
+* item b
+** sub item b
+**: continuation of sub item b ''doesn't work''
+
+# item a
+# item b
+## sub item b
+
+; concept 
+: explanation
+; another concept
+: another explanation
+; definition lists : don't support inlined definitions like this one
+
+==== Mixing list types ====
+
+* You can even do mixed lists
+*# and nest them
+*# inside each other
+*#* or break lines<br>in lists.
+*#; definition lists
+*#: can be 
+*#:; nested : too
+
+----
+=== Links ===
+
+Internal link: [[Home]] of [[MediaWiki page]]
