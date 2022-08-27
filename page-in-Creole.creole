@@ -1,0 +1,71 @@
+=== Text
+
+//emphasized// (e.g., italics)
+ 
+**strongly emphasized** (e.g., bold)
+
+You can add\\a line break wherever you need.
+
+{{{--stricken text--}}} is not supported
+
+Footnotes and external refs are not supported:\\
+This is a external referenced information ##[[http://github.com]]|link##
+
+this is a text trying to add space here:         far text.
+
+this is a text actually trying it: ~  ~  ~  ~  ~  ~  ~  far text.\\
+//however, this is still doesn't work//
+
+
+ref^^superscript^^
+
+ref''subscript'''
+
+----
+
+=== Lists
+
+* Bullet list
+* Second item
+** Sub item
+
+# Numbered list
+# Second item
+## Sub item
+
+----
+
+=== Links
+
+Link to internal wiki page: [[Home]]
+
+The doc says the format should be {{{url|link_text}}} but the GH implementation uses {{{link_text|link}}}
+External link: [[repo page|https://github.com/krhkt/22_001]]
+
+----
+
+=== Image
+
+**Note**: dragging an image to the edit area won't convert it into creole syntax and will just produce a HTML tag.
+
+But it works if the syntax is explicitly written:
+
+{{https://user-images.githubusercontent.com/89042777/187041853-aaeb895a-2986-4c8d-b93b-783867a0dbe6.png|creole alt text}}
+
+----
+=== Table
+
+|=Heading Col 1 |=Heading Col 2         |
+|Cell 1.1       |Two lines\\in Cell 1.2 |
+|Cell 2.1       |Cell 2.2               |
+
+
+----
+=== Pre
+{{{
+ this is a pre block
+}}}
+
+and this is an {{{**escaped**}}} text
+
+----
