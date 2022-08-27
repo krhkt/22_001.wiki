@@ -58,4 +58,4 @@ blockquote requires html tags
 
 Internal link: [[Home]], and to the same page: [[MediaWiki page]]
 
-A page section can also be linked: [[MediaWiki page#Links]]
+A page section can also be linked: [[MediaWiki page#links]]
