@@ -39,7 +39,7 @@ ref,,subscript,,
 
 Link to internal wiki page: [[Home]]
 
-The doc says the format should be {{{url|link_text}}} but the GH implementation uses {{{link_text|link}}}
+The doc says the format should be {{{url|link_text}}} but the GH implementation uses {{{link_text|url}}}
 External link: [[repo page|https://github.com/krhkt/22_001]]
 
 ----
