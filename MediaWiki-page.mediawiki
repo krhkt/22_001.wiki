@@ -56,4 +56,4 @@ blockquote requires html tags
 ----
 === Links ===
 
-Internal link: [[Home]], but to the same page is rendered weirdly: [[MediaWiki page]]
+Internal link: [[Home]], and to the same page: [[MediaWiki page]]
