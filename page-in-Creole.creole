@@ -19,7 +19,7 @@ this is a text actually trying it: ~  ~  ~  ~  ~  ~  ~  far text.\\
 
 ref^^superscript^^
 
-ref''subscript'''
+ref,,subscript,,
 
 ----
 
